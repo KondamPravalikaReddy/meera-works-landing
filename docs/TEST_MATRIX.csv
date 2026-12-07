@@ -1,0 +1,13 @@
+﻿ID,Check,Expected,Observed,Status,Evidence
+T01,320px,No horizontal page overflow,User confirmed the page fits at 320px without horizontal scrolling.,PASS,User confirmation in chat
+T02,390px,Stacked layout matches mobile reference,"Mobile layout visually reviewed; hero, illustration and feature cards stack appropriately in the supplied screenshot.",PASS_VISUAL,User-provided 390px mobile screenshot
+T03,768px,Fluid tablet layout,User confirmed the layout fits at 768px without overlap or horizontal scrolling.,PASS,User confirmation in chat
+T04,1440px,Desktop hierarchy matches reference,Desktop layout visually reviewed; navigation and two-column hero are visible in the supplied screenshot.,PASS_VISUAL,User-provided desktop screenshot
+T05,Navigation,All anchors work; mobile menu keyboard accessible,User confirmed the mobile menu opens and closes and navigation links work. Keyboard-only operation was not separately verified.,PARTIAL,User confirmation in chat; keyboard-only test outstanding
+T06,Semantic structure,Header main sections footer and one h1,"Source inspection confirmed header, main, section, article and footer elements. A single-h1 check was not separately performed.",PARTIAL,findstr output from src/App.jsx; verify h1 count separately
+T07,Components,Four functional components; reusable feature rendering,React component/section structure and data-driven feature rendering were reviewed in App.jsx.,PASS_CODE_REVIEW,src/App.jsx source review
+T08,CSS,Tailwind and modular styles; no inline styles,"No style= attributes were found in JSX. Page uses custom CSS classes; Tailwind reports no utility classes detected, so Tailwind utility usage is not verified.",PARTIAL,findstr output from src/*.jsx; Tailwind build warning
+T09,Images,Logo and artwork load with alt text,Logo and workspace illustration are visible in the supplied screenshots; both img elements have descriptive alt attributes.,PASS,User-provided screenshots and findstr output from src/App.jsx
+T10,Console,No errors during navigation,Console screenshot after page load/refresh showed no visible red errors. Console during navigation was not separately captured.,PASS_LOAD_ONLY,User-provided Chrome DevTools Console screenshot
+T11,Build,Production build exits successfully,npm run build completed successfully with Vite 8.4.1; npm audit reported 0 vulnerabilities.,PASS,User-provided terminal output
+T12,Deployment,Live preview loads; private repository accessible to reviewer,Live Vercel URL opened successfully in Incognito. Reviewer access to the private GitHub repository has not yet been confirmed.,PARTIAL,User confirmation of Incognito live-site access; GitHub reviewer access pending
