@@ -1,0 +1,13 @@
+﻿Test ID,Test,Expected Result,Observed Result,Status,Evidence
+T01,320px mobile layout,Layout fits viewport without horizontal scrolling,Not yet verified,NOT_RUN,
+T02,390px mobile layout,Mobile layout matches supplied design and fits viewport,Screenshot reviewed; layout appears responsive,PASS_VISUAL,User-provided 390px screenshot
+T03,768px tablet layout,Tablet layout adapts without overflow,Not yet verified,NOT_RUN,
+T04,1440px desktop layout,Desktop layout matches supplied design,Screenshot reviewed; layout appears responsive,PASS_VISUAL,User-provided desktop screenshot
+T05,Navigation and mobile menu,Links navigate correctly; menu opens and closes,Not yet verified,NOT_RUN,
+T06,Semantic HTML structure,"Header, main, section and footer landmarks are used appropriately","Source includes header, section and footer; main landmark not independently verified",PARTIAL,
+T07,React component structure,"Header, Hero, Features and Footer are implemented as components/sections",Component/section structure inspected in App.jsx,PASS_CODE_REVIEW,src/App.jsx
+T08,CSS and inline styles,Modular CSS; no unintended inline styling,Not yet independently verified across all source files,NOT_RUN,
+T09,Images and alt text,Images load and meaningful images have appropriate alt text,Alt text is present in inspected App.jsx; all asset loading not independently verified,PARTIAL,src/App.jsx
+T10,Browser console,No unexpected console errors,Not yet verified,NOT_RUN,
+T11,Production build,npm run build completes successfully,Vite 8.4.1 production build completed successfully,PASS,Terminal output supplied by user
+T12,Deployment and GitHub access,Live URL loads and repository access is configured as required,Not yet completed/verified,NOT_RUN,
