@@ -1,7 +1,7 @@
 Meera Works — Completion Note
 
-GitHub repository: [ADD PRIVATE REPOSITORY URL]
-Live preview: [ADD DEPLOYMENT URL]
+GitHub repository: https://github.com/KondamPravalikaReddy/meera-works-landing
+Live preview: https://meera-works-landing.vercel.app/
 
 Implementation: React 18 + Vite 8 + JavaScript + CSS3. Includes semantic Header, Hero, Features and Footer components, responsive navigation, supplied brand artwork and approved copy. Tailwind CSS 3 is configured in the project; the current page styling primarily uses custom CSS classes.
 
