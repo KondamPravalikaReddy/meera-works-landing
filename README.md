@@ -1,50 +1,110 @@
 # Meera Works — Responsive React Landing Page
 
-A mobile-first, single-page marketing website built with React 18, Vite 5 and Tailwind CSS 3. The page follows the supplied Meera Works desktop and mobile design references and uses the approved copy in `src/content.json`.
+A mobile-first, single-page marketing website built with React 18, Vite 8 and responsive CSS3. The page follows the supplied Meera Works desktop and mobile design references and uses the approved copy in `src/content.json`.
 
 ## Features
+
 - Semantic `header`, `nav`, `main`, `section`, `article` and `footer` structure
-- Separate Header, Hero, Features and Footer functional components
+- Component-based architecture with Header, Hero, Features and Footer components
 - Responsive desktop navigation and keyboard-operable mobile menu
 - Feature cards rendered from content data to avoid repeated markup
 - Supplied SVG logo and workspace illustration with descriptive alternative text
-- Fluid CSS Grid/Flexbox layouts and visible keyboard focus styles
+- Fluid CSS Grid and Flexbox layouts
+- Responsive mobile-first styling and visible keyboard focus styles
 - No external trackers, fonts or runtime image dependencies
 
+## Technology Stack
+
+- React: 18.3.1
+- React DOM: 18.3.1
+- Vite: 8.4.1
+- JavaScript (ES Modules)
+- HTML5
+- CSS3
+- Tailwind CSS: 3.4.17 (configured)
+- PostCSS: 8.5.34
+- Autoprefixer: 10.4.20
+
+The page primarily uses custom CSS classes for its styling.
+
 ## Requirements
-- Node.js 22 LTS (per supplied setup guide)
+
+- Node.js 22.x
 - npm
 
-## Install and run
+## Installation
+
+Clone the repository and navigate to the project directory.
+
+Install dependencies:
+
 ```bash
 npm install
+```
+
+## Development Server
+
+Start the local development server:
+
+```bash
 npm run dev
 ```
-Open the local URL printed by Vite.
 
-## Production build and preview
+Open the local URL printed by Vite in your browser.
+
+## Production Build
+
+Generate the production build:
+
 ```bash
 npm run build
+```
+
+The production output is generated in the `dist/` directory.
+
+## Preview Production Build
+
+```bash
 npm run preview
 ```
-The production output is generated in `dist/`.
 
-## Dependencies
-`React: 18.3.1
-React DOM: 18.3.1
-Vite: 8.4.1
-@vitejs/plugin-react: 6.3.1
-Tailwind CSS: 3.4.17
-PostCSS: 8.5.34
-Autoprefixer: 10.4.20`
+## Project Structure
 
-## Project structure
 ```text
-public/assets/       Supplied SVG brand artwork
-src/App.jsx          Header, Hero, Features and Footer components
-src/content.json     Approved marketing copy and feature data
-src/styles.css       Tailwind directives and responsive page styles
+meera-works-landing/
+├── public/
+│   └── assets/
+│       ├── logo.svg
+│       └── workspace.svg
+├── src/
+│   ├── components/
+│   ├── App.jsx
+│   ├── content.json
+│   ├── main.jsx
+│   └── styles.css
+├── docs/
+│   └── TEST_MATRIX.csv
+├── index.html
+├── package.json
+├── package-lock.json
+├── postcss.config.js
+├── tailwind.config.js
+└── vite.config.js
 ```
 
-## QA
-See `docs/TEST_MATRIX.csv`. Fill in observed results and evidence only after running each check in the target browser/device sizes. Design references are included in `docs/` for comparison.
+## Quality Assurance
+
+Refer to `docs/TEST_MATRIX.csv` for the testing checklist.
+
+Record observed results and evidence only after performing each test in the target browser and viewport sizes.
+
+Desktop and mobile design reference screenshots are included in the `docs/` directory.
+
+## Build and Security Verification
+
+- Production build: Successful
+- Dependency audit: 0 vulnerabilities reported at the time of verification
+
+## Project Status
+
+Responsive React landing page developed according to the supplied Meera Works design references and project requirements.
